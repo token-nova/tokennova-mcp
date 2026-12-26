@@ -17,7 +17,7 @@ TokenNova Network Token 对接助手。在支持 MCP 的 AI 编程工具（Grok 
 打开终端，依次执行：
 
 ```bash
-git clone https://github.com/jiaxli/tokennova-mcp.git
+git clone https://github.com/token-nova/tokennova-mcp.git
 cd tokennova-mcp
 npm install
 npm run build
